@@ -1,0 +1,22 @@
+{
+  "name": "gesture-draw",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "make:ppt": "node scripts/make-ppt.mjs",
+    "make:docx": "python scripts/make-docx.py"
+  },
+  "devDependencies": {
+    "pptxgenjs": "^4.0.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "@tensorflow-models/handpose": "^0.1.0",
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}
